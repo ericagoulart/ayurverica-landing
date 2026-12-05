@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ayurveda — Cuidado integral</title>
+  <meta name="description" content="Acompanhamento em Ayurveda com escuta atenta e rotina personalizada.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Source+Sans+3:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap nav">
+      <div class="brand">
+        <span class="brand-mark" aria-hidden="true">ॐ</span>
+        <span class="brand-name">Ayurveda</span>
+      </div>
+      <a class="btn btn-small" href="#contato">Agendar conversa</a>
+    </div>
+  </header>
+  <main>
+    <section class="hero">
+      <div class="wrap hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">Cuidado integral · corpo, mente e rotina</p>
+          <h1>Equilíbrio que começa pela <em>escuta</em>.</h1>
+          <p class="lead">Acompanhamento em Ayurveda com anamnese cuidadosa, orientações de rotina e seguimento próximo — no seu ritmo.</p>
+          <div class="hero-actions">
+            <a class="btn" href="#contato">Quero saber mais</a>
+            <p class="note">Primeira conversa sem compromisso.</p>
+          </div>
+        </div>
+        <div class="hero-card" aria-label="Pilares do acompanhamento">
+          <div class="pillar">
+            <span class="pillar-icon">🌿</span>
+            <div><h3>Anamnese completa</h3><p>Entendemos sua história, hábitos e momento de vida.</p></div>
+          </div>
+          <div class="pillar">
+            <span class="pillar-icon">☀️</span>
+            <div><h3>Rotina personalizada</h3><p>Orientações práticas de alimentação, sono e autocuidado.</p></div>
+          </div>
+          <div class="pillar">
+            <span class="pillar-icon">🤝</span>
+            <div><h3>Acompanhamento</h3><p>Retornos para ajustar o plano com cuidado e continuidade.</p></div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="section section-soft" id="sobre">
+      <div class="wrap narrow">
+        <p class="eyebrow">Para quem é</p>
+        <h2>Um espaço para cuidar de você com calma.</h2>
+        <p class="section-lead">O Ayurveda olha para a pessoa como um todo. O acompanhamento é indicado para quem busca mais equilíbrio na rotina, bem-estar e energia — com orientações que cabem na vida real.</p>
+      </div>
+    </section>
+    <section class="section" id="contato">
+      <div class="wrap contact-card">
+        <div>
+          <p class="eyebrow">Contato</p>
+          <h2>Vamos conversar?</h2>
+          <p class="section-lead">Deixe uma mensagem e retornaremos para agendar sua primeira conversa.</p>
+        </div>
+        <form class="contact-form" onsubmit="event.preventDefault(); this.querySelector('.form-feedback').textContent='Mensagem registrada (página de teste).'; this.reset();">
+          <label><span>Nome</span><input type="text" name="nome" placeholder="Seu nome" required></label>
+          <label><span>WhatsApp ou e-mail</span><input type="text" name="contato" placeholder="Como podemos responder?" required></label>
+          <label><span>Mensagem</span><textarea name="mensagem" rows="4" placeholder="Conte um pouco do que você busca"></textarea></label>
+          <button class="btn" type="submit">Enviar mensagem</button>
+          <p class="form-feedback" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <p><span class="brand-name">Ayurveda</span> · cuidado integral</p>
+      <p class="footer-note">Conteúdo ilustrativo, não substitui orientação profissional.</p>
+    </div>
+  </footer>
+</body>
+</html>
