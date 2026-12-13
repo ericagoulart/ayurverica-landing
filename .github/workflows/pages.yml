@@ -6,7 +6,7 @@ on:
   workflow_dispatch:
 
 permissions:
-  contents: read
+  contents: write
   pages: write
   id-token: write
 
@@ -23,6 +23,18 @@ jobs:
     steps:
       - name: Checkout
         uses: actions/checkout@v4
+      - name: Import approved files (only while the manifest exists)
+        run: |
+          [ -f import.sha256 ] || exit 0
+          base=https://ayurveda-cuidado-integral-teste-landing-page-de-qw97kyc3fm.openbot.site
+          awk '{print $2}' import.sha256 | while read -r f; do curl -fsS --retry 3 -o "$f" "$base/$f"; done
+          sha256sum -c import.sha256
+          rm import.sha256
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -m "Importa os arquivos aprovados da landing page"
+          git push
       - name: Setup Pages
         uses: actions/configure-pages@v5
         with:
