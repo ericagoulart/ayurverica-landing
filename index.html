@@ -190,5 +190,24 @@
   <p><a href="privacidade.html">Política de privacidade</a> · <a href="mailto:contato.ayurverica@gmail.com">contato.ayurverica@gmail.com</a></p>
 </footer>
 
+<div class="lang-hint" id="langHint" hidden><a href="#" id="langHintLink"></a><button type="button" id="langHintClose" aria-label="Fechar">×</button></div>
+<script>
+(function(){
+  var here=document.documentElement.lang.slice(0,2);
+  var nav=(navigator.language||'').slice(0,2).toLowerCase();
+  var opts={pt:['index.html','Ler em português'],en:['en.html','Read in English'],es:['es.html','Leer en español']};
+  var hint=document.getElementById('langHint');
+  function save(v){try{localStorage.setItem('ayv-lang',v)}catch(e){}}
+  function saved(){try{return localStorage.getItem('ayv-lang')}catch(e){return null}}
+  document.querySelectorAll('.lang a').forEach(function(a){a.addEventListener('click',function(){save(a.hreflang)})});
+  document.getElementById('langHintClose').addEventListener('click',function(){save('closed');hint.hidden=true});
+  if(nav!==here && opts[nav] && !saved()){
+    var l=document.getElementById('langHintLink');
+    l.href=opts[nav][0]; l.textContent=opts[nav][1]; l.hreflang=nav;
+    l.addEventListener('click',function(){save(nav)});
+    hint.hidden=false;
+  }
+})();
+</script>
 </body>
 </html>
