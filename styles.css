@@ -58,3 +58,7 @@ summary{cursor:pointer;font-weight:500}details p{margin:10px 0 0;color:var(--mut
 .checks li{position:relative;background:#fff;border:1px solid var(--line);border-radius:18px;padding:18px 20px 18px 52px;font-weight:500}
 .checks li::before{content:"";position:absolute;left:22px;top:26px;width:12px;height:12px;border-radius:50%;background:var(--aqua);box-shadow:0 0 0 5px var(--mist)}
 .split .formacao li{margin-bottom:4px}
+.card.wide{grid-column:1/-1;background:var(--deep);border-color:var(--deep);color:#fff}
+.card.wide h3{color:#fff;font-size:1.8rem}.card.wide .tag,.card.wide .curio b{color:var(--aqua)}
+.card.wide p{color:#e3efec;font-size:1rem;max-width:860px}.card.wide em{color:var(--aqua)}
+.card.wide .curio{color:#fff;border-top-color:rgba(255,255,255,.2)}
